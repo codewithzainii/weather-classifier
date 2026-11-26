@@ -1,0 +1,6 @@
+dataset/
+weather_dataset_500_per_class/
+*.h5
+VGG16/*.keras
+__pycache__/
+*.pyc
